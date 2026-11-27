@@ -2,25 +2,58 @@
  * Configuration for WhatsApp rotation and site constants
  */
 
-// Número oficial de WhatsApp: (43) 99856-1481 → 5543998561481.
-// Para rotacionar entre vários números no futuro, basta trocar os itens das listas.
-const WHATSAPP_OFICIAL = "5543998561481"; // (43) 99856-1481
-
 export const WHATSAPP_POOLS = {
-  TESTE: [WHATSAPP_OFICIAL],
-  COMPRA: [WHATSAPP_OFICIAL],
-  COMPLETO: [WHATSAPP_OFICIAL],
-  HOME: [WHATSAPP_OFICIAL],
+  TESTE: [
+    "5555555555555", // TELEFONE 1
+    "5555555555555", // TELEFONE 2
+    "5555555555555", // TELEFONE 3
+    "5555555555555", // TELEFONE 4
+    "5555555555555", // TELEFONE 5
+    "5555555555555", // TELEFONE 6
+    "5555555555555", // TELEFONE 7
+    "5555555555555", // TELEFONE 8
+  ],
+  COMPRA: [
+    "5555555555555", // TELEFONE 1
+    "5555555555555", // TELEFONE 2
+    "5555555555555", // TELEFONE 3
+    "5555555555555", // TELEFONE 4
+    "5555555555555", // TELEFONE 5
+    "5555555555555", // TELEFONE 6
+    "5555555555555", // TELEFONE 7
+    "5555555555555", // TELEFONE 8
+  ],
+  COMPLETO: [
+    "5555555555555", // TELEFONE 1
+    "5555555555555", // TELEFONE 2
+    "5555555555555", // TELEFONE 3
+    "5555555555555", // TELEFONE 4
+    "5555555555555", // TELEFONE 5
+    "5555555555555", // TELEFONE 6
+    "5555555555555", // TELEFONE 7
+    "5555555555555", // TELEFONE 8
+  ],
+  HOME: [
+    "5555555555555", // TELEFONE 1
+    "5555555555555", // TELEFONE 2
+    "5555555555555", // TELEFONE 3
+    "5555555555555", // TELEFONE 4
+    "5555555555555", // TELEFONE 5
+    "5555555555555", // TELEFONE 6
+    "5555555555555", // TELEFONE 7
+    "5555555555555", // TELEFONE 8
+  ],
 };
 
 export const SITE_CONFIG = {
-  name: "RD Filmes In View",
-  email: "rdgraficooportunidades20@gmail.com",
-  phone: "(43) 99856-1481",
-  description: "RD Filmes In View - Portal de entretenimento digital.",
+  name: "COLOQUE_NOME_DO_SITE_AQUI",
+  email: "COLOQUE_SEU_EMAIL_AQUI",
+  address: "COLOQUE_SEU_ENDEREÇO_AQUI",
+  cnpj: "COLOQUE_SEU_CPF/CNPJ_AQUI",
+  description: "Filmes My View - O maior portal de compra de IPTV e P2P",
   regionTitle: "Atendimento 100% ONLINE",
-  footerDisclaimer: "Venha Conferir com um teste Gratuito.",
-  copyright: "© 2026 RD Filmes In View"
+  footerDisclaimer: "Venha Conferir com um teste Gratuito de 2 horas",
+  copyright: "© 2026 Filmes My View - Melhor No Rank em 2026"
 };
 
 export type PoolType = keyof typeof WHATSAPP_POOLS;

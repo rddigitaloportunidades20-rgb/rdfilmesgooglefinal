@@ -157,8 +157,9 @@ export function Footer() {
         <div className="text-[11px] leading-relaxed">
           <strong className={`${isBlog ? 'text-white' : 'text-brand-primary'} block mb-2 uppercase tracking-widest opacity-50`}>Contato & Suporte</strong>
           <div className={isBlog ? 'text-slate-500' : 'text-slate-500'}>
+            Responsável: {SITE_CONFIG.name}<br />
             E-mail: {SITE_CONFIG.email}<br />
-            Telefone: {SITE_CONFIG.phone}<br />
+            {SITE_CONFIG.address}<br />
           </div>
           <div className="mt-2 space-y-1">
             <a href={getWhatsAppLink("Olá, quero falar com as vendas.", "TESTE")} target="_blank" rel="noreferrer" className="text-brand-accent font-bold hover:underline block">WhatsApp VENDAS</a>
@@ -174,12 +175,13 @@ export function Footer() {
             <Link to="/direitos-autorais">Direitos Autorais</Link>
           </div>
           <div className="text-slate-400 mt-2">
-            {SITE_CONFIG.copyright}
+            {SITE_CONFIG.copyright}<br />
+            CNPJ: {SITE_CONFIG.cnpj}
           </div>
         </div>
       </div>
       <div className={`border-t mt-8 pt-6 text-[10px] text-center leading-relaxed ${isBlog ? 'border-[#1f2a3e] text-slate-600' : 'border-slate-100 text-slate-400'}`}>
-        <strong>RD Filmes In View</strong> é um guia informativo independente. Não vendemos IPTV, listas de canais, streaming próprio ou acesso a filmes, séries e canais. Apenas orientamos usuários sobre plataformas oficiais e legais.
+        <strong>Filmes My View</strong> é um guia informativo independente. Não vendemos IPTV, listas de canais, streaming próprio ou acesso a filmes, séries e canais. Apenas orientamos usuários sobre plataformas oficiais e legais.
       </div>
     </footer>
   );
