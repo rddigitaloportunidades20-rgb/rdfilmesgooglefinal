@@ -17,6 +17,7 @@
  */
 import { GESTAUTO_CFG } from './config';
 import { WHATSAPP_MODAL_CONFIG } from '../constants';
+import { registrarConversaoWhatsApp } from '../gtag-conversao';
 
 const CFG = GESTAUTO_CFG;
 const CLIENTE_VERSAO = 'site-snippet/3.0.0';
@@ -314,6 +315,7 @@ function preAbrir(novaAba: boolean): Window | null {
 
 /** Leva a aba pré-aberta ao link; se ela não existir (bloqueada ou fechada), abre na mesma aba. */
 function irPara(link: string, destino: Window | null) {
+  registrarConversaoWhatsApp();
   if (destino && !destino.closed) {
     try { destino.location.href = link; return; } catch { /* segue para a mesma aba */ }
   }
