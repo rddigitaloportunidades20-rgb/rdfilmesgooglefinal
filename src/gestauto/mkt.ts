@@ -11,6 +11,7 @@
  * e registrar o ouvinte de clique antes dos demais.
  */
 import { GESTAUTO_CFG } from './config';
+import { registrarConversaoWhatsApp } from '../gtag-conversao';
 
 const CFG = GESTAUTO_CFG;
 const CLIENTE_VERSAO = 'site-snippet/3.0.0';
@@ -213,6 +214,7 @@ async function abrir(numero: string, base: string, novaAba: boolean, contexto: s
     const msg = ref ? (base ? base + '\n' + ref : ref) : base;
     const link = 'https://wa.me/' + numero + (msg ? '?text=' + encodeURIComponent(msg) : '');
     emVoo = false;
+    registrarConversaoWhatsApp();
     // Se a aba pré-aberta não existir mais (bloqueada ou fechada), abre na mesma aba.
     let abriu = false;
     if (destino && !destino.closed) {
